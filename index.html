@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Planner PRO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+		<div class="navbar">
+  <a href="https://www.youtube.com/watch?v=aQnsbFtUHG4&list=RDaQnsbFtUHG4&start_radio=1">
+    <img src="logo.png" class="logo">
+  </a>
+</div>
+
+
+<div class="container">
+
+
+
+  <h1>Tussi fitness</h1>
+  <p class="subtitle">Completa la información para para que veas que Tu si puedes ser fitness</p>
+
+  <form id="form">
+
+    <div class="card">
+      <h2>Datos personales</h2>
+
+      <label>¿Cuál es tu edad?</label>
+      <input type="number" id="edad" required>
+
+      <label>¿Cuál es tu peso actual (kg)?</label>
+      <input type="number" id="peso" required>
+
+      <label>¿Cuál es tu altura (cm)?</label>
+      <input type="number" id="altura" required>
+    </div>
+
+    <div class="card">
+      <h2>Entrenamiento</h2>
+
+      <label>¿En qué nivel te consideras?</label>
+      <select id="nivel">
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+      </select>
+
+      <label>¿Cuál es tu objetivo principal?</label>
+      <select id="objetivo">
+        <option value="volumen">Ganancia muscular</option>
+        <option value="definicion">Pérdida de grasa</option>
+        <option value="fuerza">Fuerza</option>
+      </select>
+
+      <label>¿Cuántos días puedes entrenar por semana?</label>
+      <input type="number" id="dias" required>
+
+      <label>¿Cuántas comidas haces al día?</label>
+      <input type="number" id="comidas" required>
+    </div>
+
+    <div class="card">
+      <h2>Preferencias alimenticias</h2>
+      <label><input type="checkbox" value="pollo" class="food"> Pollo</label>
+      <label><input type="checkbox" value="carne" class="food"> Carne</label>
+      <label><input type="checkbox" value="huevo" class="food"> Huevo</label>
+      <label><input type="checkbox" value="atun" class="food"> Atún</label>
+    </div>
+
+    <button type="submit">Generar Plan</button>
+  </form>
+
+  <div id="out"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
